@@ -1,16 +1,9 @@
-# awazon
+# E-Store
 
-A new Flutter project.
+A Flutter shopping interface with welcome and sign-in screens, a product list, product details and a cart.
 
-## Getting Started
+The sign-in form checks the email format only. There is no real account system, and the products are sample data from [`Product.dart`](lib/models/Product.dart).
 
-This project is a starting point for a Flutter application.
+## Status
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This is one of my early projects, from 2022, kept as it was. It needs an older SDK to build. For how I work now, see the pinned projects on [my profile](https://github.com/momagdy75).
